@@ -1,0 +1,7 @@
+Fuente: holidayguru
+Cuándo: 2027-01-02T08:44:36.178Z
+Motivo: No se ha podido leer ninguna página de Holidayguru (último error: no se ha encontrado ninguna oferta (¿ha cambiado la página?))
+
+pagina-1.html: https://www.holidayguru.es/deals/
+pagina-2.html: https://www.holidayguru.es/ofertas-ultimo-minuto/
+pagina-3.html: https://www.holidayguru.es/escapadas-fin-de-semana/
